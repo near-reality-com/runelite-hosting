@@ -1,10 +1,10 @@
 {
   "artifacts": [
     {
-      "hash": "95fd6e1b4a5d13fba3f3ac06932752538bca1695af96eb0d2a15c49d5a7efad3",
-      "name": "runelite-client-shaded-1.4.26.jar",
-      "path": "https://raw.githubusercontent.com/near-reality-com/runelite-hosting/master/stable/runelite-client-shaded-1.4.26.jar",
-      "size": 36987950
+      "hash": "db67568d873237b30c36d8dd42d3eae58e2eb490c32e4e473c2c6494c6937ef0",
+      "name": "runelite-client-shaded-1.4.27.jar",
+      "path": "https://raw.githubusercontent.com/near-reality-com/runelite-hosting/master/stable/runelite-client-shaded-1.4.27.jar",
+      "size": 36991464
     }
   ],
   "clientJvm17Arguments": [
@@ -70,5 +70,5 @@
     "-XX:CompileThreshold=1500"
   ],
   "updates": [],
-  "version": "1.4.26"
+  "version": "1.4.27"
 }
